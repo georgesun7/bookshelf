@@ -4,18 +4,17 @@ import { motion } from "framer-motion";
 
 const sections = [
   { label: "about", path: "/about" },
-  { label: "written", path: "/written" },
+  { label: "written + data stories", path: "/written" },
   { label: "video", path: "/video" },
   { label: "visual", path: "/visual" },
   { label: "projects", path: "/projects" },
 ];
 
 const phrases = [
-  "storytell",
-  "learn about people",
-  "solve problems",
-  "write",
-  "be a journalist",
+  "storytelling",
+  "learning people",
+  "digging for the truth",
+  "being a journalist"
 ];
 
 const Index = () => {
@@ -101,7 +100,7 @@ const Index = () => {
         transition={{ duration: 0.6, delay: georgeDelay }}
         className="mt-8 text-lg md:text-2xl font-body text-muted-foreground tracking-wide text-center mb-12"
       >
-        and i love to {rotatingText}
+        and i love {rotatingText}
         <motion.span
           animate={{ opacity: [1, 1, 0, 0] }}
           transition={{

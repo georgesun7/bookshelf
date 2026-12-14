@@ -53,6 +53,13 @@ const writtenWorks: WrittenWorkItem[] = [
     external: true,
   },
   {
+    title: "A dive into the Red Line’s crime problem",
+    date: "May 2026",
+    description: "A decade of data shows that theft dominates crime near Red Line stations.",
+    href: "/written/cta-crime",
+    type: "data",
+  },
+  {
     title: "Artistic swimming’s beauty comes at a cost",
     date: "March 2026",
     description: "Athletes endure injuries, exhaustion and financial strain.",

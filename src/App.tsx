@@ -13,10 +13,12 @@ import ArtisticSwimming from "./pages/ArtisticSwimming";
 import TrinketsTreasure from "./pages/TrinketsTreasure";
 import NonviolentGunPossession from "./pages/NonviolentGunPossession";
 import ElectedSchoolBoard from "./pages/ElectedSchoolBoard";
+import CTA_Crime from "./pages/CTA_Crime";
 import NBAShotQualityModel from "./pages/NBAShotQualityModel";
 import Project2 from "./pages/Project2";
 import Project3 from "./pages/Project3";
 import NotFound from "./pages/NotFound";
+import ScrollToTop from "./components/ScrollToTop";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +28,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <HashRouter>
+        <ScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
@@ -38,6 +41,7 @@ const App = () => (
           <Route path="/written/trinkets-and-treasure" element={<TrinketsTreasure />} />
           <Route path="/written/nonviolent-gun-possession" element={<NonviolentGunPossession />} />
           <Route path="/written/elected-school-board" element={<ElectedSchoolBoard />} />
+          <Route path="/written/cta-crime" element={<CTA_Crime />} />
 
           <Route path="/projects/nba-shot-quality-model" element={<NBAShotQualityModel />} />
           <Route path="/projects/project-2" element={<Project2 />} />
