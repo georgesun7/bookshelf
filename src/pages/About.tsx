@@ -13,20 +13,25 @@ const About = () => {
         <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_340px] gap-12 md:gap-16 items-start mb-12">
           <div className="space-y-5">
             <p className="text-lg text-foreground font-body leading-relaxed">
-              Hey! I'm George, a rising junior at Northwestern pursuing a B.S. in Journalism and a B.A. in Data Science.
+              Hey! I'm George, a junior at Northwestern pursuing a B.S. in Journalism and a B.A. in Data Science.
               I'm a journalist and writer based in the Chicago area, but am originally from Vancouver, Canada. My interests
               lie in investigative reporting and documentary journalism.
             </p>
 
             <p className="text-muted-foreground font-body leading-relaxed">
-              This summer, I'll be working at <strong>The Chicago Reporter</strong> as an Investigative Reporting Intern where I'll be researching and writing data-driven stories
-              on public policy around the Chicagoland area. Next fall, I'll be serving as the Editor-in-Chief of nuAZN, an Asian-interest literary magazine at Northwestern. 
-              And in the winter, I'll be residing in Washington D.C. and reporting on Capitol Hill as part of Northwestern's Medill on the Hill program.
+              This winter, I'll be residing in Washington D.C. and reporting on Capitol Hill as part of Northwestern's Medill on the Hill program. In the fall,
+              I served as the Editor-in-Chief of nuAZN, an Asian-interest literary magazine at Northwestern. You
+              can read our online version of Issue 39's stories <a href="https://nuazn.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground transition-colors">here</a>.
+            </p>
+
+            <p className="text-muted-foreground font-body leading-relaxed">  
+              Last summer, I interned at <strong>The Chicago Reporter</strong> as an Investigative Reporting Intern where I researched and created visualizations for several data-driven stories
+              on public policy around the Chicagoland area.
             </p>
 
             <p className="text-muted-foreground font-body leading-relaxed">
-              When I'm not chasing a story, I love playing basketball, journaling and learning languages. My current obsession is American Sign Language.
-              I'll be in between Chicago, Minneapolis, New York City, Vancouver and Shanghai this summer, so I'm happy to chat anytime and anywhere!
+              When I'm not chasing a story, I love playing basketball, reading and learning languages. My current obsession is American Sign Language.
+              I'll be in between Boston, Chicago, D.C., New York City and Vancouver this winter, so I'm happy to chat anytime and anywhere!
             </p>
           </div>
 

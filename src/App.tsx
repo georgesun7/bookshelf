@@ -11,6 +11,8 @@ import Visual from "./pages/Visual";
 import Projects from "./pages/Projects";
 import ArtisticSwimming from "./pages/ArtisticSwimming";
 import TrinketsTreasure from "./pages/TrinketsTreasure";
+import NonviolentGunPossession from "./pages/NonviolentGunPossession";
+import ElectedSchoolBoard from "./pages/ElectedSchoolBoard";
 import NBAShotQualityModel from "./pages/NBAShotQualityModel";
 import Project2 from "./pages/Project2";
 import Project3 from "./pages/Project3";
@@ -34,6 +36,8 @@ const App = () => (
 
           <Route path="/written/artistic-swimming" element={<ArtisticSwimming />} />
           <Route path="/written/trinkets-and-treasure" element={<TrinketsTreasure />} />
+          <Route path="/written/nonviolent-gun-possession" element={<NonviolentGunPossession />} />
+          <Route path="/written/elected-school-board" element={<ElectedSchoolBoard />} />
 
           <Route path="/projects/nba-shot-quality-model" element={<NBAShotQualityModel />} />
           <Route path="/projects/project-2" element={<Project2 />} />
