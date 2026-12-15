@@ -77,7 +77,7 @@ then you’re going to have to take a job,” Samuel-Gavat said.
           <p>
 As a result, Solymosyová turned to social media, where she uploads videos of herself dancing
 underwater. When she first started out, it was a way of educating people about synchronized
-swimming, but now, she’s earning money through partnerships and it’s become her livelihood.
+swimming, but now, she’s earning money through partnerships and it has become her livelihood.
           </p>
 
           <p>
